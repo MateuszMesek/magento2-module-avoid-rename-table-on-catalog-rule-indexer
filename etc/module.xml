@@ -3,7 +3,7 @@
     <module name="MateuszMesek_AvoidRenameTableOnCatalogRuleIndexer">
         <sequence>
             <module name="Magento_CatalogRule"/>
-            <module name="MateuszMesek_DatabaseDataTransfer"/>
+            <module name="MateuszMesek_AvoidRenameTable"/>
         </sequence>
     </module>
 </config>

@@ -1,21 +1,25 @@
 {
     "name": "mateuszmesek-magento2/module-avoid-rename-table-on-catalog-rule-indexer",
-    "description": "N/A",
+    "description": "Transfers the working table's data instead of swapping the catalog rule index tables that have triggers",
     "type": "magento2-module",
-    "require": {
-        "magento/framework": "*",
-        "magento/module-catalog-rule": "*",
-        "mateuszmesek-magento2/module-database-data-transfer": "^0.1"
-    },
     "license": [
         "MIT"
     ],
+    "require": {
+        "php": ">=8.1",
+        "magento/framework": "*",
+        "magento/module-catalog-rule": "*",
+        "mateuszmesek-magento2/module-avoid-rename-table": "^1.0"
+    },
     "autoload": {
         "files": [
             "registration.php"
         ],
         "psr-4": {
-            "MateuszMesek\\AvoidRenameTableOnCatalogRuleIndexer\\": "src"
-        }
+            "MateuszMesek\\AvoidRenameTableOnCatalogRuleIndexer\\": ""
+        },
+        "exclude-from-classmap": [
+            "/Test/"
+        ]
     }
 }
